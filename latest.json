@@ -1,43 +1,43 @@
 {
-  "version": "0.1.25",
-  "tag": "v0.1.25",
-  "published_at": "2026-12-02T19:21:31Z",
+  "version": "0.1.26",
+  "tag": "v0.1.26",
+  "published_at": "2026-12-02T21:25:55Z",
   "repository": "https://github.com/watasuio/watasu-cli",
   "platforms": {
     "darwin-amd64": {
-      "asset": "watasu_0.1.25_darwin_amd64.tar.gz",
+      "asset": "watasu_0.1.26_darwin_amd64.tar.gz",
       "archive": "tar.gz",
       "binary": "watasu",
-      "url": "https://github.com/watasuio/watasu-cli/releases/download/v0.1.25/watasu_0.1.25_darwin_amd64.tar.gz",
-      "checksum": "b810fffc9058a8609de3967cc525035b94fe6e39b247a2a6e2d372b1aefec5ae"
+      "url": "https://github.com/watasuio/watasu-cli/releases/download/v0.1.26/watasu_0.1.26_darwin_amd64.tar.gz",
+      "checksum": "7dbaea6b9d027c7aa420b533c9fca0b064741ad6facaccedc7acdae52c2d1646"
     },
     "darwin-arm64": {
-      "asset": "watasu_0.1.25_darwin_arm64.tar.gz",
+      "asset": "watasu_0.1.26_darwin_arm64.tar.gz",
       "archive": "tar.gz",
       "binary": "watasu",
-      "url": "https://github.com/watasuio/watasu-cli/releases/download/v0.1.25/watasu_0.1.25_darwin_arm64.tar.gz",
-      "checksum": "9bae2a0c267f0a59923fac81d186f1ace5c2e9b899b1b7674bfbe48ba2bb109e"
+      "url": "https://github.com/watasuio/watasu-cli/releases/download/v0.1.26/watasu_0.1.26_darwin_arm64.tar.gz",
+      "checksum": "3f690260c01fd2907332c6b4e3315ca3da2cde6386dd2c28dee521effc52aef0"
     },
     "linux-amd64": {
-      "asset": "watasu_0.1.25_linux_amd64.tar.gz",
+      "asset": "watasu_0.1.26_linux_amd64.tar.gz",
       "archive": "tar.gz",
       "binary": "watasu",
-      "url": "https://github.com/watasuio/watasu-cli/releases/download/v0.1.25/watasu_0.1.25_linux_amd64.tar.gz",
-      "checksum": "9cf361da2ea34ba7ef343b0f8712863bedf156d9e1ed6fd2461e8d1a19ff7ef2"
+      "url": "https://github.com/watasuio/watasu-cli/releases/download/v0.1.26/watasu_0.1.26_linux_amd64.tar.gz",
+      "checksum": "65d163b9080a2bf0de09b1d897137459d5bd80e1d5b88630e299484631107942"
     },
     "linux-arm64": {
-      "asset": "watasu_0.1.25_linux_arm64.tar.gz",
+      "asset": "watasu_0.1.26_linux_arm64.tar.gz",
       "archive": "tar.gz",
       "binary": "watasu",
-      "url": "https://github.com/watasuio/watasu-cli/releases/download/v0.1.25/watasu_0.1.25_linux_arm64.tar.gz",
-      "checksum": "798616edfc28206c6e36a633c0818cf28bbeca7050a2007ce2d527f3f58a1114"
+      "url": "https://github.com/watasuio/watasu-cli/releases/download/v0.1.26/watasu_0.1.26_linux_arm64.tar.gz",
+      "checksum": "daac5de63f21955640c7a15345b89fdfd3f6306e17d40abc436d9b615bf7cdca"
     },
     "windows-amd64": {
-      "asset": "watasu_0.1.25_windows_amd64.zip",
+      "asset": "watasu_0.1.26_windows_amd64.zip",
       "archive": "zip",
       "binary": "watasu.exe",
-      "url": "https://github.com/watasuio/watasu-cli/releases/download/v0.1.25/watasu_0.1.25_windows_amd64.zip",
-      "checksum": "bcd57504a44f50616b1ab99b1a61cc7f2e57c47e7a5517e199fc183b78286380"
+      "url": "https://github.com/watasuio/watasu-cli/releases/download/v0.1.26/watasu_0.1.26_windows_amd64.zip",
+      "checksum": "21e2b292000d9173d0d22dc552fc7e936f5858b6550024ef3ad112532836418a"
     }
   }
 }
